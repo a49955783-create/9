@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تحديث مركز العمليات للشرطة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Intro -->
+  <div id="intro">
+    <div class="intro-content">
+      <h1 class="intro-title">شرطة ريسبكت</h1>
+      <p class="intro-subtitle">تحديث مركز العمليات</p>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div id="main" class="hidden">
+    <header>
+      <h2>تحديث مركز العمليات للشرطة</h2>
+    </header>
+
+    <!-- الحقول الأساسية -->
+    <section class="form-section">
+      <label>اسم العمليات:</label>
+      <input type="text" id="opsName" placeholder="اكتب اسم العمليات">
+      <div id="opsError" class="error"></div>
+
+      <label>كود العمليات:</label>
+      <input type="text" id="opsCode" placeholder="اكتب كود العمليات">
+
+      <label>النائب:</label>
+      <input type="text" id="deputyName" placeholder="اكتب اسم النائب">
+      <div id="deputyError" class="error"></div>
+
+      <label>كود النائب:</label>
+      <input type="text" id="deputyCode" placeholder="اكتب كود النائب">
+    </section>
+
+    <!-- رفع الصور -->
+    <section class="upload">
+      <p>اسحب وأفلت صورة هنا، أو الصقها بـ <b>Ctrl+V</b></p>
+      <input type="file" id="fileInput" accept="image/*">
+    </section>
+
+    <!-- الجدول -->
+    <section class="results">
+      <table id="dataTable">
+        <thead>
+          <tr><th>الاسم</th><th>الكود</th><th>الحالة</th><th>الموقع</th><th>إجراءات</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <button id="addRow">➕ إضافة سطر جديد</button>
+    </section>
+
+    <!-- النتيجة -->
+    <section id="finalOutput" class="output hidden"></section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
